@@ -1,8 +1,8 @@
-The pdf documented the Mangalabas Grammar (Published in eCAADe, 2023)
+The pdf documented the Mangalabas Grammar (Published in eCAADe, 2023).
 Mangalabas is a historic muti-court mansion in Bangladesh. It represents the multi-court house type mimicing the courtyard based living style in rural Bangladesh.
 manglabas Grammar encoded the vernacular style and the code shared in this repository is the computer implementation of this Grammar.
 The computer implementation touched another layer: how user can manipulate shape rules and guide the design generation process.
-Users can guide the design through text inputs
+Users can guide the design through text inputs.
 A prototype design of the user-interface could be found here:
 https://xd.adobe.com/view/7135041a-06c2-4d5d-9f7c-610279929cef-2466/
 
